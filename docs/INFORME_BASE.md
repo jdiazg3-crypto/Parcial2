@@ -4,15 +4,18 @@
 
 ## Portada
 
-- Institución: [institución]
-- Programa: [programa]
+- Institución: Universidad de Cartagena
+- Programa: Ingeniería de Software
 - Asignatura: Estructuras de Datos
 - Actividad: Unidad IV, Actividad 4
-- Estudiante: [nombre y código]
+- Semestre: Cuarto
+- Grupo: A1
+- Estudiante: Juan Sebastián Díaz González
+- Código: [código estudiantil]
 - Docente: [docente]
-- Fecha: [fecha]
+- Fecha: 5 de diciembre de 2026
 - Repositorio: https://github.com/jdiazg3-crypto/Parcial2
-- Video: [URL del video]
+- Video: https://youtu.be/SwfN_JMR4hw
 
 ## Introducción y problema
 
@@ -42,10 +45,6 @@ El grafo representa las rutas de distribución. Es dirigido porque una conexión
 8. Ejecutar BFS y DFS desde `Proveedor Café`.
 9. Ejecutar Dijkstra desde `Proveedor Café` hasta `Destino Cali`.
 10. Crear durante el video una conexión nueva y explicar el resultado esperado.
-
-## Guion breve de sustentación
-
-Explicar primero que el árbol describe pertenencia jerárquica y que el grafo describe rutas adicionales. Mostrar `TreeNode` y la lista de hijos; después `SupplyChainTree` y sus recorridos. En el grafo, mostrar la lista de adyacencia, explicar que BFS usa una cola, que DFS profundiza usando recursividad y que Dijkstra compara costos acumulados. Finalmente ejecutar las pruebas y realizar una modificación nueva.
 
 ## Conclusiones
 
