@@ -11,8 +11,8 @@
 - Semestre: Cuarto
 - Grupo: A1
 - Estudiante: Juan Sebastián Díaz González
-- Código: [código estudiantil]
-- Docente: [docente]
+- Código: 7502510010
+- Docente: Jhon Arrieta
 - Fecha: 5 de diciembre de 2026
 - Repositorio: https://github.com/jdiazg3-crypto/Parcial2
 - Video: https://youtu.be/SwfN_JMR4hw
